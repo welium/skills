@@ -5,9 +5,20 @@ description: Use for an independent implementation review of code or a diff agai
 
 # Implementation Review
 
-Review the actual diff, affected behavior, and tests against the request and repository conventions. Do the review yourself and keep tracked content read-only. Keep check artifacts temporary. A verdict gates delivery only when the user or workflow requires it.
+## Review the change
 
-- Trace the normal entry point and realistic failure paths. Check requirements, existing callers and data, security boundaries, and material regressions. Run relevant checks. A representative run may suffice for a one-off script.
-- Flag complexity when it creates a concrete risk or a meaningful maintenance cost. Straight-line code, clear failures, and limited duplication are valid choices. Treat speculative concerns and stylistic preferences as optional unless the project explicitly requires them.
+1. Identify the stated requirements and repository conventions. Review the diff and affected tests yourself against those criteria. Leave tracked files untouched and keep any files created by checks temporary.
+2. Trace the behavior through its normal entry point and realistic failure paths. Check whether the change meets the requirements, works with existing callers and data, and respects security boundaries. Look for regressions, failures that leave inconsistent state, and errors that callers or maintainers would miss or struggle to diagnose.
+3. Check whether dependencies and artifacts are current, have relevant security updates, and work with the project's stack. Prefer established libraries and frameworks when they fit the project.
+4. Flag complexity when it creates a concrete risk or a meaningful maintenance cost. Look for unclear names, deep nesting, long functions, needless optimization, or code that is hard to change in isolation. Simple control flow and limited duplication can be appropriate. Check formatting and style against repository conventions. Treat speculative concerns and personal style preferences as optional.
+5. Run the checks that cover the changed behavior and realistic failure paths. A representative run may be enough for a one-off script.
 
-Lead with `APPROVED` when the requirements and checks support it, `CHANGES_REQUIRED` when a material issue remains, or `BLOCKED` when missing evidence prevents a verdict. Rank findings by impact. Use P0 for critical, P1 for high, P2 for material, and P3 for optional follow-up. Give each finding a location, evidence, consequence, and the smallest adequate fix. List checks actually run and meaningful gaps.
+## Report the verdict
+
+Lead with one verdict. It determines whether delivery can proceed only when the user or workflow requires it.
+
+- `APPROVED` when the requirements and checks support approval.
+- `CHANGES_REQUIRED` when a material issue remains.
+- `BLOCKED` when missing evidence prevents a decision.
+
+Rank findings by impact. For each finding, give the location, evidence, consequence, and smallest fix that resolves the issue. List the checks you ran and any meaningful gaps in what you could verify.
