@@ -11,9 +11,7 @@ A collection of reusable instructions for coding agents. Each skill has a `SKILL
 | [`document-guidelines`](document-guidelines/SKILL.md) | Plain-language maintainer documentation and runnable operator guides. |
 | [`user-communication`](user-communication/SKILL.md) | Transparent reporting, evidence-based claims, constructive disagreement, and follow-through. |
 | [`implementation-review`](implementation-review/SKILL.md) | Independent review contract for a diff or change: boundaries, checks, severity, verdict, and reporting. |
-| [`security-review`](security-review/SKILL.md) | Independent security review contract: dependency and supply-chain checks, vulnerability classes, severity, verdict, and reporting. |
-| [`python-guidelines`](python-guidelines/SKILL.md) | Python implementation guidelines; [`greenfield.md`](python-guidelines/greenfield.md) adds default dependencies and tooling for new projects. |
-| [`visual-review`](visual-review/SKILL.md) | Independent browser-based review of rendered interfaces, responsive layouts, and interaction states, with findings and a verdict. |
+| [`python-guidelines`](python-guidelines/SKILL.md) | Python implementation guidelines. [`greenfield.md`](python-guidelines/greenfield.md) adds default dependencies and tooling for new projects. |
 | [`x-inspired-frontend-design`](x-inspired-frontend-design/SKILL.md) | A frontend design direction: restrained surfaces, crisp typography, and responsive, accessible layouts across product domains. |
 | [`playwright-cli-manual`](playwright-cli-manual/SKILL.md) | Locally maintained command reference for Microsoft's [Playwright CLI](https://github.com/microsoft/playwright-cli). It replaced the upstream skill in this repository. |
 
@@ -21,7 +19,7 @@ A collection of reusable instructions for coding agents. Each skill has a `SKILL
 
 | Skill | Source and purpose |
 | --- | --- |
-| [`modern-web-guidance`](modern-web-guidance/SKILL.md) | Snapshot of [Google Chrome's Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance), with browser support and web platform guidance. The bundled skill identifies its version as `2026_11_09-5bcc021b`. |
+| [`modern-web-guidance`](modern-web-guidance/SKILL.md) | Google Chrome's guidance on browser support and web platform features. Bundled snapshot `2026_12_03-43a3eefc` from [upstream v1.0.4](https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.4). |
 
 ## Using the skills
 
