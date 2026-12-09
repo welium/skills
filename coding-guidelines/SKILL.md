@@ -24,6 +24,7 @@ description: Use when planning, writing, changing, or reviewing code. Covers rev
 - Verify changed behavior through its normal entry point. When refactoring, check that callers still get the behavior they rely on. When changing a shared rule, check representative paths for consistent results. Match the checks to the impact and realistic failure modes.
 - Write logs for people first. Include useful diagnostic context and omit sensitive values. Add structured output when a consumer needs it. Make progress visible during long operations.
 - Use familiar terms and units in the UI. Tell users when missing, stale, or estimated data changes how they should interpret a result or what they should do next. Keep implementation details in maintainer docs.
+- Keep implementation details in maintainer docs, away from user-facing UI.
 
 ## Ongoing maintenance
 
