@@ -9,7 +9,7 @@ description: Use when planning, writing, changing, or reviewing code. Covers rev
 
 - Make routine, reversible decisions using the request and repository conventions. State assumptions that affect the result. Ask when ambiguity could materially change the outcome, when proceeding could cross a stated boundary, or when a decision is costly to undo.
 - Skip speculative work. If a credible failure mode warrants extra complexity, weigh its likelihood and impact against the maintenance cost. Keep the change focused and preserve behavior that callers rely on.
-- Reuse repository code first. Prefer the standard library or an existing dependency when it fits. Add a dependency when it clearly simplifies the work or provides a capability the project needs.
+- Reuse existing code, the standard library, or a dependency the project already uses when it fits. When the alternative is building and maintaining substantial functionality yourself, prefer a well-maintained library. Choose a license compatible with the project’s intended use and distribution. Among comparable options, prefer a permissive license.”
 
 ## Changing existing code
 
@@ -24,3 +24,9 @@ description: Use when planning, writing, changing, or reviewing code. Covers rev
 - Verify changed behavior through its normal entry point. When refactoring, check that callers still get the behavior they rely on. When changing a shared rule, check representative paths for consistent results. Match the checks to the impact and realistic failure modes.
 - Write logs for people first. Include useful diagnostic context and omit sensitive values. Add structured output when a consumer needs it. Make progress visible during long operations.
 - Use familiar terms and units in the UI. Tell users when missing, stale, or estimated data changes how they should interpret a result or what they should do next. Keep implementation details in maintainer docs.
+
+## Ongoing maintenance
+
+- Start migrating as soon as upstream deprecates an API or dependency you use. Complete the migration well before support ends. Remove compatibility workarounds as soon as all supported versions and callers can use the replacement.
+- Fix technical debt promptly when it slows development, causes recurring failures, or makes changes risky. Prioritize a focused refactor or rewrite when it can resolve the underlying problem faster than repeated patches.
+- Investigate warnings your change introduces or exposes in the code you touch. Fix the cause before calling the change complete. Avoid simply suppressing or ignoring warnings without understanding and addressing the underlying issue.
