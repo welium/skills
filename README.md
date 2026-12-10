@@ -6,14 +6,11 @@ A collection of reusable instructions for coding agents. Each skill has a `SKILL
 
 | Skill | Purpose |
 | --- | --- |
-| [`agent-delegation`](agent-delegation/SKILL.md) | Contract for delegating work to agents: required context, references, and the evidence standard for completion. |
-| [`coding-guidelines`](coding-guidelines/SKILL.md) | Practical engineering defaults: scope and complexity, change discipline, default stack, error handling, logging, and UI/UX. |
+| [`agent-delegation`](agent-delegation/SKILL.md) | Task ownership, context, and evidence of completion when delegating to another agent. |
+| [`coding-guidelines`](coding-guidelines/SKILL.md) | Reversible decisions, scope control, and readable, reliable implementation. |
 | [`document-guidelines`](document-guidelines/SKILL.md) | Plain-language maintainer documentation and runnable operator guides. |
-| [`user-communication`](user-communication/SKILL.md) | Transparent reporting, evidence-based claims, constructive disagreement, and follow-through. |
-| [`implementation-review`](implementation-review/SKILL.md) | Independent review contract for a diff or change: boundaries, checks, severity, verdict, and reporting. |
-| [`python-guidelines`](python-guidelines/SKILL.md) | Python implementation guidelines. [`greenfield.md`](python-guidelines/greenfield.md) adds default dependencies and tooling for new projects. |
-| [`x-inspired-frontend-design`](x-inspired-frontend-design/SKILL.md) | A frontend design direction: restrained surfaces, crisp typography, and responsive, accessible layouts across product domains. |
-| [`playwright-cli-manual`](playwright-cli-manual/SKILL.md) | Locally maintained command reference for Microsoft's [Playwright CLI](https://github.com/microsoft/playwright-cli). It replaced the upstream skill in this repository. |
+| [`python-guidelines`](python-guidelines/SKILL.md) | Python typing, concurrency, and performance. [`greenfield.md`](python-guidelines/greenfield.md) covers dependencies and tooling for new projects. |
+| [`user-communication`](user-communication/SKILL.md) | Progress updates, evidence-based reporting, constructive disagreement, and guidance on structuring substantive replies. |
 
 ## External skills
 
